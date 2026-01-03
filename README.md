@@ -2,8 +2,7 @@
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6c67f092-73c0-4229-9c25-b22ac088c9aa" />
 
-Overview
-This project focuses on analyzing credit card transactions to detect fraudulent activity. Using statistical analysis, data visualization, and dimensionality reduction techniques like PCA and t-SNE, we aim to understand patterns in the data and build a framework for identifying potential fraud.
+Overview: This project focuses on analyzing credit card transactions to detect fraudulent activity. Using statistical analysis, data visualization, and dimensionality reduction techniques like PCA and t-SNE, we aim to understand patterns in the data and build a framework for identifying potential fraud.
 
 Dataset
 1. The dataset consists of anonymized credit card transactions.
